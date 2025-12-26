@@ -1,0 +1,94 @@
+.footer {
+  background-color: #063255;
+  padding: 80px 0 40px;
+  color: #ffffff;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* LEFT */
+.footer-logo {
+  width: 140px;
+}
+
+.footer-text {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+}
+
+.footer-logos {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-logos img {
+  width: 20px;
+  cursor: pointer;
+}
+
+.footer-info {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 20px;
+}
+
+/* TITLES */
+.footer-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* LINKS */
+.footer-link {
+  font-size: 16px;
+  color: #ffffff;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.footer-link:hover {
+  opacity: 1;
+}
+
+/* INPUT */
+.footer-input {
+  width: 260px;
+  height: 44px;
+  border-radius: 31px;
+  border: none;
+  padding: 0 20px;
+  outline: none;
+}
+
+.footer-button {
+  width: 156px;
+  height: 54px;
+  background-color: #f58a07;
+  border-radius: 31px;
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* POLICY */
+.footer-policy {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 10px;
+}

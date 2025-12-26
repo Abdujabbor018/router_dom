@@ -1,0 +1,34 @@
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 150px;
+}
+
+.about-text {
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 72px;
+    letter-spacing: -3%;
+    color: rgba(29, 52, 68, 1);
+    padding-bottom: 20px;
+}
+
+
+.about-info {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: rgba(91, 91, 91, 1);
+    padding-bottom: 20px;
+}
+
+.about-btn {
+    width: 171px;
+    height: 54px;
+    border-radius: 27px;
+    color: white;
+    background-color: rgba(245, 138, 7, 1);
+    margin-bottom: 20px;
+}
